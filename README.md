@@ -8,6 +8,6 @@ Full stack developer based in Lyon, France, with over 6 years of experience in w
 - **Data:** SQL Server, MySQL, MongoDB, Azure Cosmos DB
 - **Testing:** MSTest, SpecFlow / Reqnroll
 
-I speak French, English and Arabic.
+I speak Arabic, English and French.
 
 [LinkedIn](https://www.linkedin.com/in/mohammed-lyahyaoui)

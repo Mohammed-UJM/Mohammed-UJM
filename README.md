@@ -6,8 +6,8 @@ Full stack developer based in Lyon, France, with over 6 years of experience in w
 - **Front end:** Vue.js, Angular, React, TypeScript
 - **Mobile:** React Native, Flutter
 - **Data:** SQL Server, MySQL, MongoDB, Azure Cosmos DB
-- **Testing:** MSTest, SpecFlow / Reqnroll
+- **Testing:** MSTest, SpecFlow / Reqnroll, Vitest, Jest
 
-I speak Arabic, English and French.
+I speak French, English and Arabic.
 
 [LinkedIn](https://www.linkedin.com/in/mohammed-lyahyaoui)

@@ -1,16 +1,13 @@
-## Hi there 👋
+# Mohammed Lyahyaoui
 
-<!--
-**Mohammed-UJM/Mohammed-UJM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack developer based in Lyon, France, with over 6 years of experience in web and mobile development.
 
-Here are some ideas to get you started:
+- **Back end:** C#, ASP.NET Core, .NET Framework, Node.js
+- **Front end:** Vue.js, Angular, React, TypeScript
+- **Mobile:** React Native, Flutter
+- **Data:** SQL Server, MySQL, MongoDB, Azure Cosmos DB
+- **Testing:** MSTest, SpecFlow / Reqnroll
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I speak French, English and Arabic.
+
+[LinkedIn](https://www.linkedin.com/in/mohammed-lyahyaoui)
